@@ -55,12 +55,12 @@ localPort = 5000
 externalPort = 80
 
 [[ports]]
-localPort = 34839
-externalPort = 3001
-
-[[ports]]
 localPort = 43033
 externalPort = 3000
+
+[[ports]]
+localPort = 43885
+externalPort = 3002
 
 [agent]
 expertMode = true
