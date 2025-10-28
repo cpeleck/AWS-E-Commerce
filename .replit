@@ -32,10 +32,10 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "workflow.run"
-args = "Server"
+args = "Web Server"
 
 [[workflows.workflow]]
-name = "Server"
+name = "Web Server"
 author = "agent"
 
 [[workflows.workflow.tasks]]
@@ -55,12 +55,8 @@ localPort = 5000
 externalPort = 80
 
 [[ports]]
-localPort = 43033
+localPort = 44153
 externalPort = 3000
-
-[[ports]]
-localPort = 43885
-externalPort = 3002
 
 [agent]
 expertMode = true
